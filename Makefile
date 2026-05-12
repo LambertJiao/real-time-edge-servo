@@ -81,6 +81,11 @@ install:
 	install -m 664 example/x6b_sv680_delta_axis.xml $(DESTDIR)$(HOME_DIR)/nservo_example
 	install -m 664 example/x6b_sv680_delta_tp_arrays $(DESTDIR)$(HOME_DIR)/nservo_example
 	install -m 664 example/x3e_csp_60_config.xml $(DESTDIR)$(HOME_DIR)/nservo_example
+	install -m 664 example/hcfa_y7_csp_4axis.xml $(DESTDIR)$(HOME_DIR)/nservo_example
+	install -m 664 example/hcfa_y7_csp_4axis_arrays $(DESTDIR)$(HOME_DIR)/nservo_example
+	install -m 664 example/hcfa_y7_csp_32axis.xml $(DESTDIR)$(HOME_DIR)/nservo_example
+	install -m 664 example/hcfa_y7_csp_32axis_arrays $(DESTDIR)$(HOME_DIR)/nservo_example
+
 clean:
 	rm *.o *.a
 %.o:%.c
